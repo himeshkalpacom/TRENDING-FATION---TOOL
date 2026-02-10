@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fation Trend | Daily Trending Fashion & Beauty</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Fation Trend</a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#trending">Trending</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <i class="fas fa-search"></i>
+                <i class="fas fa-heart"></i>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="subtitle">New Collection 2026</span>
+            <h1>Discover Your <br> <span class="highlight">Daily Sparkle</span></h1>
+            <p>Explore the latest trends in dresses, skincare, and beauty essentials tailored just for you.</p>
+            <a href="#trending" class="btn primary-btn">Shop Now</a>
+        </div>
+        <div class="hero-image">
+            <div class="blob"></div>
+            <!-- We will use CSS to add a background image here or an img tag if we had one -->
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=2070&auto=format&fit=crop"
+                alt="Fashion Model" class="hero-img">
+        </div>
+    </header>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Browse by Category</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="category-grid">
+                <div class="category-card" data-category="dresses">
+                    <div class="cat-icon"><i class="fas fa-tshirt"></i></div>
+                    <h3>Dresses</h3>
+                </div>
+                <div class="category-card" data-category="creams">
+                    <div class="cat-icon"><i class="fas fa-flask"></i></div>
+                    <h3>Creams</h3>
+                </div>
+                <div class="category-card" data-category="shampoos">
+                    <div class="cat-icon"><i class="fas fa-pump-soap"></i></div>
+                    <h3>Shampoos</h3>
+                </div>
+                <div class="category-card" data-category="makeup">
+                    <div class="cat-icon"><i class="fas fa-magic"></i></div>
+                    <h3>Makeup Sets</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature: Daily Trending -->
+    <section id="trending" class="trending">
+        <div class="container">
+            <div class="section-header">
+                <h2>Daily Trending</h2>
+                <p>Top picks for today based on latest styles.</p>
+                <div class="underline"></div>
+            </div>
+
+            <!-- Filters -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="dress">Dresses</button>
+                <button class="filter-btn" data-filter="cream">Creams</button>
+                <button class="filter-btn" data-filter="shampoo">Shampoos</button>
+                <button class="filter-btn" data-filter="makeup">Makeup</button>
+            </div>
+
+            <div class="product-grid" id="productjson-container">
+                <!-- Products will be injected here by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Section -->
+    <section class="promo">
+        <div class="container">
+            <div class="promo-content">
+                <h2>Get 20% Off Your First Makeup Set</h2>
+                <p>Use code <strong>FATION20</strong> at checkout.</p>
+                <a href="#trending" class="btn white-btn">Shop Makeup</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Newsletter -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-col">
+                <h3>Fation Trend</h3>
+                <p>Your one-stop destination for daily fashion updates and beauty care.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#trending">Shop</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Stay in the Loop</h3>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                </form>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Fation Trend. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
